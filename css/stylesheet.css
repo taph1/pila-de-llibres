@@ -19,12 +19,20 @@ header {
 
 header img {
   position: relative;
-  left: -500px;
+  left: max(-500px, calc(90px - 50vw));
   bottom: 8px;
   size: 550px 200px;
 }
 
 
+
+/* En pantallas pequeñas el logo se reduce para no tapar el menú */
+@media (max-width: 1250px) {
+  header img {
+    transform: scale(0.5);
+    transform-origin: top left;
+  }
+}
 
 header::after {
     content: "";
@@ -295,21 +303,14 @@ main ul {
 
 
 footer {
-  position: relative;
-  bottom: -20px;
   background: #1b1b1b;
   color: white;
- height: 220px;
+  margin-top: 40px;
+  padding: 30px 40px;
   display: flex;
-  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 80px;
-}
-
-footer div {
-  margin: 10px;
-  flex: 1;
-  min-width: 200px;
+  justify-content: space-between;
+  gap: 30px 50px;
 }
 
 footer h2 {
@@ -318,74 +319,33 @@ footer h2 {
   text-transform: uppercase;
   color: white;
 }
-div.Whatsapp {
-position: relative;
-right: -40px;
-top: -30px;
-color: #ccc;
-text-decoration: none;
-}
-div.insta {
-position: relative;
-left: 150px;
-top: -167px;
+
+footer p {
+  margin: 0 0 8px;
 }
 
-div.Whatsapp p {
-position: relative;
-bottom: -28px;
-left: -10px;
-}
-
-.number {
-  position: relative;
-  left: -10px;
-  bottom: -40px;
-}
-
-.Whatsapp img {
-  position: relative;
-  bottom: -60px;
-}
-h2.siguenos {
-position: relative;
-right: -80px;
-}
-
-div.insta p{
-position: relative;
-bottom: -27px;
-left: -10px;
+footer .sociales {
+  display: flex;
+  gap: 30px;
+  color: #ccc;
 }
 
 footer .sociales img {
-position: relative;
-bottom: -40px;
   width: 30px;
-  margin-left: 10px;
- transition: scale(2.2);
-}
-
-div.horari {
-position: relative;
-top: -40px;
-left: -140px;
-font-size: 1em;
-}
-
-div.horari2 {
-position: relative;
-top: -60px;
-left: -140px;
-font-size: 1em;
+  transition: transform 0.2s;
 }
 
 footer .sociales a img:hover {
-  transform: scale(2.2);
+  transform: scale(1.2);
+}
+
+footer .insignia img {
+  width: 100px;
 }
 
 footer ul {
   list-style: none;
+  margin: 0;
   padding: 0;
 }
 
@@ -400,23 +360,9 @@ footer ul li a {
   font-weight: bolder;
   transition: color 0.3s;
 }
-li.onson {
-position: relative;
-right: 70px;
-}
 
 footer ul li a:hover {
-font-size: 1em;
   color: #e6c523;
-  transform: scale(10.10);
-}
-
-
-.copyright {
-position: relative;
-left: -430px;
-bottom: 0px;
-
 }
 
 div.category p {
@@ -425,43 +371,6 @@ div.category p {
   font-size: 2em;
   font-weight: bolder;
 }
-
-.copyright p {
-position: relative;
-bottom: -40px;
-left: 40px;
-font-size: 1em;
-font-weight: bolder;
-}
-
-.copy {
-position: relative;
-top: -65px;
-left: -140px;
-}
-
-.copytitle {
-position: relative;
-left: -100px;
-}
-
-.trobans {
-position: relative;
-right: -400px;
-bottom: -14px;
-}
-
-div.insignia img {
-  position: relative;
- bottom: -40px;
-  width: 100px;
-  left: -60Px;
-}
-
-
-
-
-
 
 /* colocar titulos en el centro */
 
